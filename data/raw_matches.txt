@@ -74,17 +74,17 @@
 === Frontier
 2026-09-05|9:00 AM MDT|Real Salt Lake|5|1|ALBION SC Colorado|Zion's Bank Training Center - Indoor Training Field (West)|League
 2026-09-12|2:00 PM CDT|Austin FC|5|2|AC River|St. David's Performance Center – Field 3|League
-2026-09-12|2:00 PM CDT|Capital City SC|1|2|GFI Academy|1849 Park - Field #2|League
+2026-09-12|2:00 PM CDT|Capital City SC|1|2|Global Football Innovation Academy|1849 Park - Field #2|League
 2026-09-12|12:30 PM CDT|SGA|1|3|Dallas Hornets|Noack Sports Complex Field 1|League
 2026-09-13|12:30 PM CDT|Houston Dynamo FC|4|1|ALBION SC Colorado|SaberCats Stadium - Stadium|League
 2026-09-13|11:00 AM MDT|Real Salt Lake|6|0|Houston Rangers|Zions Bank Stadium|League
-2026-09-19|4:00 PM CDT|AC River|2|2|GFI Academy|Soccer Central - Field #3|League
+2026-09-19|4:00 PM CDT|AC River|2|2|Global Football Innovation Academy|Soccer Central - Field #3|League
 2026-09-19|9:30 AM MDT|ALBION SC Colorado|2|1|FC Dallas|East Boulder Community Center - East Turf|League
 2026-09-19|9:00 AM CDT|Austin FC|4|1|SGA|St. David's Performance Center - Parmer Field|League
 2026-09-19|12:00 PM CDT|Houston Rangers|6|1|Capital City SC|Paul D Rushing Park - Field 3|League
 2026-09-20|1:00 PM MDT|ALBION SC Colorado|0|4|Tulsa Greenwood SC|Twin Peaks Classical Academy - Field 1|League
 2026-09-26|2:00 PM CDT|AC River|2|2|Houston Rangers|Soccer Central - Field #2|League
-2026-09-26|2:00 PM CDT|GFI Academy|6|0|SGA|Lenze Rd - Field 1|League
+2026-09-26|2:00 PM CDT|Global Football Innovation Academy|6|0|SGA|Lenze Rd - Field 1|League
 2026-09-26|8:00 AM MDT|Real Salt Lake|5|0|Dallas Hornets|Zion's Bank Training Center - Indoor Training Field (West)|League
 2026-09-27|1:00 PM CDT|Capital City SC|0|0|AC River|1849 Park - Field #2|League
 2026-09-27|1:30 PM CDT|Houston Dynamo FC|5|0|SGA|SaberCats Stadium - Stadium|League
@@ -92,28 +92,28 @@
 2026-10-03|2:00 PM MDT|ALBION SC Colorado|3|1|Houston Rangers|East Boulder Community Center - East Turf|League
 2026-10-03|3:30 PM CDT|Austin FC|5|2|Capital City SC|St. David's Performance Center - Parmer Field|League
 2026-10-03|9:00 AM CDT|Houston Dynamo FC|3|3|Real Salt Lake|Houston Sports Park - Field 1|League
-2026-10-04|9:00 AM MDT|ALBION SC Colorado|1|2|GFI Academy|Twin Peaks Classical Academy - Field 1|League
+2026-10-04|9:00 AM MDT|ALBION SC Colorado|1|2|Global Football Innovation Academy|Twin Peaks Classical Academy - Field 1|League
 2026-10-04|1:00 PM CDT|FC Dallas|1|0|AC River|Toyota Soccer Center - Field 2|League
 2026-10-17|4:15 PM CDT|Capital City SC|0|5|Austin FC|Round Rock Multipurpose Complex - Field 2|League
 2026-10-17|11:00 AM CDT|Dallas Hornets|1|0|SGA|Dallas College Richland Campus Soccer Fields - Field #3|League
-2026-10-17|2:00 PM CDT|GFI Academy|0|3|Tulsa Greenwood SC|Lenze Rd - Field 1|League
+2026-10-17|2:00 PM CDT|Global Football Innovation Academy|0|3|Tulsa Greenwood SC|Lenze Rd - Field 1|League
 2026-10-17|12:00 PM CDT|Houston Rangers|4|1|Real Salt Lake|Paul D Rushing Park - Field 1|League
 2026-10-18|10:00 AM MDT|ALBION SC Colorado|2|1|AC River|Twin Peaks Classical Academy - Field 2|League
 2026-10-18|1:00 PM CDT|FC Dallas|4|1|SGA|Toyota Soccer Center - Field 16|League
-2026-10-18|11:00 AM CDT|GFI Academy|2|4|Real Salt Lake|Lenze Rd - Field 1|League
+2026-10-18|11:00 AM CDT|Global Football Innovation Academy|2|4|Real Salt Lake|Lenze Rd - Field 1|League
 2026-10-18|11:00 AM CDT|Houston Rangers|0|1|Tulsa Greenwood SC|Paul D Rushing Park - Field 2|League
 2026-10-24|9:00 AM CDT|Dallas Hornets|1|2|ALBION SC Colorado|Dallas College Richland Campus Soccer Fields - Field #3|League
 2026-10-24|1:00 PM CDT|FC Dallas|4|0|Capital City SC|Toyota Soccer Center - Field 15|League
-2026-10-24|4:30 PM CDT|Houston Dynamo FC|5|0|GFI Academy|Houston Sports Park - Field 1|League
+2026-10-24|4:30 PM CDT|Houston Dynamo FC|5|0|Global Football Innovation Academy|Houston Sports Park - Field 1|League
 2026-10-24|2:00 PM CDT|Tulsa Greenwood SC|1|0|AC River|Ascension St. John Sportsplex - Field 9|League
 2026-10-25|11:00 AM MDT|Real Salt Lake|6|0|SGA|Zion's Bank Training Center - Indoor Training Field (West)|League
 2026-10-25|11:00 AM CDT|Tulsa Greenwood SC|6|2|ALBION SC Colorado|Ascension St. John Sportsplex - Field 9|League
 2026-10-31|10:00 AM CDT|AC River|1|5|Real Salt Lake|Soccer Central - Field #3|League
-2026-10-31|12:30 PM CDT|SGA|0|8|GFI Academy|Onion Creek Soccer Complex - Field 8|League
+2026-10-31|12:30 PM CDT|SGA|0|8|Global Football Innovation Academy|Onion Creek Soccer Complex - Field 8|League
 2026-11-01|9:00 AM CST|Austin FC|2|3|Real Salt Lake|St. David's Performance Center - Parmer Field|League
 2026-11-01|1:00 PM CST|Capital City SC|0|3|FC Dallas|Forbes MS|League
 2026-11-07|10:00 AM MST|ALBION SC Colorado|1|0|Dallas Hornets|East Boulder Community Center - West Turf|League
-2026-11-07|10:00 AM CST|GFI Academy|1|3|Houston Dynamo FC|Lenze Rd - Field 3|League
+2026-11-07|10:00 AM CST|Global Football Innovation Academy|1|3|Houston Dynamo FC|Lenze Rd - Field 3|League
 2026-11-07|2:00 PM CST|Houston Rangers|3|2|AC River|Paul D Rushing Park - Field 3|League
 2026-11-08|10:00 AM MST|ALBION SC Colorado|5|0|Capital City SC|East Boulder Community Center - East Turf|League
 2026-11-14|12:00 PM CST|Austin FC|2|3|Tulsa Greenwood SC|St. David's Performance Center – Field 3|League
@@ -124,7 +124,7 @@
 2026-11-21|12:00 PM CST|AC River|1|1|SGA|Soccer Central - Field #2|League
 2026-11-21|2:00 PM CST|Capital City SC|0|1|ALBION SC Colorado|1849 Park - Field #2|League
 2026-11-21|9:00 AM CST|Dallas Hornets|0|2|Real Salt Lake|Dallas College Richland Campus Soccer Fields - Field #3|League
-2026-11-21|2:00 PM CST|GFI Academy|6|2|Houston Rangers|Lenze Rd - Field 1|League
+2026-11-21|2:00 PM CST|Global Football Innovation Academy|6|2|Houston Rangers|Lenze Rd - Field 1|League
 2026-11-21|3:00 PM CST|Tulsa Greenwood SC|3|2|FC Dallas|Ascension St. John Sportsplex - Field 2|League
 2026-11-22|11:00 AM CST|SGA|1|1|ALBION SC Colorado|LBJ Early College High School - Turf Field|League
 2026-11-22|11:00 AM CST|Tulsa Greenwood SC|1|0|Real Salt Lake|Ascension St. John Sportsplex - Field 2|League
