@@ -23,8 +23,8 @@ Capital City SC|1|10|0|1|9|4|33
 Dallas Hornets|6|6|2|0|4|5|11
 FC Dallas|18|9|6|0|3|24|12
 Global Football Innovation Academy|16|10|5|1|4|29|21
-Houston Dynamo FC|16|7|5|1|1|26|10
-Houston Rangers|10|9|3|1|5|21|26
+Houston Dynamo FC|19|8|6|1|1|30|12
+Houston Rangers|10|10|3|1|6|23|30
 Real Salt Lake|28|12|9|1|2|41|14
 SGA|2|10|0|2|8|5|39
 Tulsa Greenwood SC|27|9|9|0|0|24|6

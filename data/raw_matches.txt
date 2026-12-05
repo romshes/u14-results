@@ -128,6 +128,7 @@
 2026-11-21|3:00 PM CST|Tulsa Greenwood SC|3|2|FC Dallas|Ascension St. John Sportsplex - Field 2|League
 2026-11-22|11:00 AM CST|SGA|1|1|ALBION SC Colorado|LBJ Early College High School - Turf Field|League
 2026-11-22|11:00 AM CST|Tulsa Greenwood SC|1|0|Real Salt Lake|Ascension St. John Sportsplex - Field 2|League
+2026-12-05|10:00 AM CST|Houston Dynamo FC|4|2|Houston Rangers|Houston Sports Park - Field 1|League
 === Mid-America
 2026-09-05|3:00 PM CDT|Bavarian United SC|4|1|Hoosier Premier|Bavarian United Soccer Club - Ramon|League
 2026-09-05|2:00 PM CDT|Chicago FC United|0|2|Cincinnati United Soccer Club|Loyola Academy Munz Campus - Field 8|League

@@ -1408,6 +1408,17 @@
   "type": "League"
  },
  {
+  "conf": "Frontier",
+  "date": "2026-12-05",
+  "time": "10:00 AM CST",
+  "home": "Houston Dynamo FC",
+  "hg": 4,
+  "ag": 2,
+  "away": "Houston Rangers",
+  "venue": "Houston Sports Park - Field 1",
+  "type": "League"
+ },
+ {
   "conf": "Mid-America",
   "date": "2026-09-05",
   "time": "3:00 PM CDT",
