@@ -4995,6 +4995,17 @@
  },
  {
   "conf": "Northeast",
+  "date": "2026-12-05",
+  "time": "11:45 AM EST",
+  "home": "Beachside of Connecticut",
+  "hg": 7,
+  "ag": 4,
+  "away": "TSF Academy",
+  "venue": "Mater Salvatoris School - Turf Field",
+  "type": "League"
+ },
+ {
+  "conf": "Northeast",
   "date": "2027-06-08",
   "time": "10:15 AM EDT",
   "home": "The Island FC East",

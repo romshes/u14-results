@@ -457,6 +457,7 @@
 2026-11-22|12:00 PM EST|Seacoast United|3|1|Bayside FC|Seacoast United Epping Outdoor Complex - Field 3|League
 2026-11-22|10:45 AM EST|The Island FC East|0|3|FC Westchester|Medford Athletic Complex (Long Island)|League
 2026-11-22|11:00 AM EST|Valeo Futbol Club|2|9|New York SC|Valeo Sport Plex - Main Field|League
+2026-12-05|11:45 AM EST|Beachside of Connecticut|7|4|TSF Academy|Mater Salvatoris School - Turf Field|League
 2027-06-08|10:15 AM EDT|The Island FC East|2|0|Blau Weiss Gottschee|Medford Athletic Complex (Long Island)|League
 === Northwest
 2026-09-05|5:00 PM PDT|Lamorinda Soccer Club|3|0|Sacramento United|Wilder Fields - Field 2 - Wilder 2|League
