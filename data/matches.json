@@ -5006,6 +5006,17 @@
  },
  {
   "conf": "Northeast",
+  "date": "2026-12-19",
+  "time": "9:30 AM EST",
+  "home": "Downtown United Soccer Club",
+  "hg": 3,
+  "ag": 4,
+  "away": "Connecticut United FC",
+  "venue": "Pier 40 CourtYard - West Field",
+  "type": "League"
+ },
+ {
+  "conf": "Northeast",
   "date": "2027-06-08",
   "time": "10:15 AM EDT",
   "home": "The Island FC East",
